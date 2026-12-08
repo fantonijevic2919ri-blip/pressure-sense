@@ -1,0 +1,8 @@
+#ifndef SERVICES_H
+#define SERVICES_H
+
+#include "esp_err.h"
+
+esp_err_t send_pressure(int32_t pressure_daily, int32_t pressure_weekly);
+
+#endif

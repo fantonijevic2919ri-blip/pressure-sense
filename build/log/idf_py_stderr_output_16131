@@ -1,0 +1,44 @@
+Command: ninja all
+fatal: detected dubious ownership in repository at '/opt/esp-idf'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /opt/esp-idf
+CMake Error at /opt/esp-idf/tools/cmake/component.cmake:231 (message):
+  CMake Warning (author) at build_properties.temp.cmake:8:
+
+    Syntax Warning in cmake code at column 106
+
+
+
+    Argument not separated from preceding token by whitespace.
+
+  Call Stack (most recent call first):
+
+    /opt/esp-idf/tools/cmake/scripts/component_get_requirements.cmake:3 (include)
+
+  This warning is for project developers.  Use -Wno-author to suppress it.
+
+  
+
+  CMake Error at
+  /home/lich/Documents/IoT/PressureSense/components/services/CMakeLists.txt:1
+  (df_component_register):
+
+    Unknown CMake command "df_component_register".
+
+  Call Stack (most recent call first):
+
+    /opt/esp-idf/tools/cmake/scripts/component_get_requirements.cmake:107 (include)
+    /opt/esp-idf/tools/cmake/scripts/component_get_requirements.cmake:163 (__component_get_requirements)
+
+
+
+  
+
+Call Stack (most recent call first):
+  /opt/esp-idf/tools/cmake/build.cmake:763 (__component_get_requirements)
+  /opt/esp-idf/tools/cmake/project.cmake:868 (idf_build_process)
+  CMakeLists.txt:8 (project)
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

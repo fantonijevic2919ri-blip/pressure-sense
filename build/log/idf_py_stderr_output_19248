@@ -1,0 +1,12 @@
+Command: ninja all
+CMake Error at CMakeLists.txt:8 (include):
+  include could not find requested file:
+
+    eil_check_idf_features
+
+
+CMake Error at CMakeLists.txt:9 (eil_check_idf_has_esp_drivers):
+  Unknown CMake command "eil_check_idf_has_esp_drivers".
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

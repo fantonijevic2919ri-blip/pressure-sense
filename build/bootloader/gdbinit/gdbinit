@@ -1,0 +1,2 @@
+source /home/lich/Documents/IoT/PressureSense/build/bootloader/gdbinit/symbols
+source /home/lich/Documents/IoT/PressureSense/build/bootloader/gdbinit/connect

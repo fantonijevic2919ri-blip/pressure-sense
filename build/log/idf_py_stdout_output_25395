@@ -1,0 +1,269 @@
+Command: /home/lich/.espressif/python_env/idf6.1_py3.14_env/bin/python /opt/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/lich/Documents/IoT/PressureSense/build/pressure_sense.elf /home/lich/Documents/IoT/PressureSense/build/bootloader/bootloader.elf -m '/home/lich/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/opt/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1.0 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 14 2026 03:37:28[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0930ch ( 37644) map[0m
+[0;32mI (100) esp_image: segment 1: paddr=00019334 vaddr=3ffb0000 size=02b3ch ( 11068) load[0m
+[0;32mI (104) esp_image: segment 2: paddr=0001be78 vaddr=40080000 size=041a0h ( 16800) load[0m
+[0;32mI (111) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0e334h ( 58164) map[0m
+[0;32mI (132) esp_image: segment 4: paddr=0002e35c vaddr=400841a0 size=06aa0h ( 27296) load[0m
+[0;32mI (144) esp_image: segment 5: paddr=00034e04 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (150) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (150) boot: Disabling RNG early entropy source...[0m
+[0;32mI (162) cpu_start: Multicore app[0m
+[0;32mI (170) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (170) cpu_start: Pro cpu start user code[0m
+[0;32mI (170) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (172) app_init: Application information:[0m
+[0;32mI (176) app_init: Project name:     pressure_sense[0m
+[0;32mI (181) app_init: App version:      1[0m
+[0;32mI (184) app_init: Compile time:     Nov 14 2026 04:20:58[0m
+[0;32mI (189) app_init: ELF file SHA256:  525422ca9...[0m
+[0;32mI (193) app_init: ESP-IDF:          v6.1.0[0m
+[0;32mI (197) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (201) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (205) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (209) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (215) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (220) heap_init: At 3FFB3568 len 0002CA98 (178 KiB): DRAM[0m
+[0;32mI (225) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (231) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (236) heap_init: At 4008AC40 len 000153C0 (84 KiB): IRAM[0m
+[0;32mI (243) spi_flash: detected chip: generic[0m
+[0;32mI (245) spi_flash: flash io: dio[0m
+[0;33mW (248) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (262) main_task: Started on CPU0[0m
+[0;32mI (262) main_task: Calling app_main()[0m
+[0;32mI (262) main_task: Returned from app_main()[0m
+[0;32mI (382) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (382) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (1462) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (1462) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (2542) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (2542) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (3632) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (3632) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (4712) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (4712) pressure_display: Daily average:  21kPa[0m
+[0;32mI (4712) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (5802) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (5802) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (6882) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (6882) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (7962) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (7962) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (9052) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (9052) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (10132) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (10132) pressure_display: Daily average:  21kPa[0m
+[0;32mI (10132) pressure_display: Daily average:  21kPa[0m
+[0;32mI (10132) pressure_display: Weekly average:  21kPa[0m
+[0;32mI (10132) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (11222) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (11222) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (12302) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (12302) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (13382) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (13382) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (14472) pressure_display: Current Pressure:  23kPa[0m
+[0;32mI (14472) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (15552) pressure_display: Current Pressure:  21kPa[0m
+[0;32mI (15552) pressure_display: Daily average:  21kPa[0m
+[0;32mI (15552) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (16642) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (16642) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (17722) pressure_display: Current Pressure:  36kPa[0m
+[0;32mI (17722) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (18802) pressure_display: Current Pressure:  35kPa[0m
+[0;32mI (18802) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (19892) pressure_display: Current Pressure:  38kPa[0m
+[0;32mI (19892) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (20972) pressure_display: Current Pressure:  34kPa[0m
+[0;32mI (20972) pressure_display: Daily average:  32kPa[0m
+[0;32mI (20972) pressure_display: Daily average:  32kPa[0m
+[0;32mI (20972) pressure_display: Weekly average:  26kPa[0m
+[0;32mI (20972) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (22052) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (22052) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (23142) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (23142) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (24222) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (24222) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (25302) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (25302) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (26382) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (26382) pressure_display: Daily average:  20kPa[0m
+[0;32mI (26382) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (27472) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (27472) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (28552) pressure_display: Current Pressure:  39kPa[0m
+[0;32mI (28552) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (29632) pressure_display: Current Pressure:  43kPa[0m
+[0;32mI (29632) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (30722) pressure_display: Current Pressure:  44kPa[0m
+[0;32mI (30722) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (31802) pressure_display: Current Pressure:  43kPa[0m
+[0;32mI (31802) pressure_display: Daily average:  36kPa[0m
+[0;32mI (31802) pressure_display: Daily average:  36kPa[0m
+[0;32mI (31802) pressure_display: Weekly average:  28kPa[0m
+[0;32mI (31802) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (32882) pressure_display: Current Pressure:  30kPa[0m
+[0;32mI (32882) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (33972) pressure_display: Current Pressure:  42kPa[0m
+[0;32mI (33972) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (35052) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (35052) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (36132) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (36132) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (37222) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (37222) pressure_display: Daily average:  28kPa[0m
+[0;32mI (37222) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (38302) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (38302) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (39382) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (39382) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (40472) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (40472) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (41552) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (41552) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (42632) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (42632) pressure_display: Daily average:  20kPa[0m
+[0;32mI (42632) pressure_display: Daily average:  20kPa[0m
+[0;32mI (42632) pressure_display: Weekly average:  24kPa[0m
+[0;32mI (42632) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (43722) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (43722) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (44802) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (44802) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (45882) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (45882) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (46972) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (46972) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (48052) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (48052) pressure_display: Daily average:  20kPa[0m
+[0;32mI (48052) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (49132) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (49132) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (50222) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (50222) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (51302) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (51302) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (52382) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (52382) RELEJ: Ukljucujem Relej.[0m
+[0;32mI (53472) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (53472) pressure_display: Daily average:  20kPa[0m
+[0;32mI (53472) pressure_display: Daily average:  20kPa[0m
+[0;32mI (53472) pressure_display: Weekly average:  20kPa[0m
+[0;32mI (53472) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (54552) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (54552) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (55632) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (55632) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (56722) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (56722) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (57802) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (57802) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (58882) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (58882) pressure_display: Daily average:  20kPa[0m
+[0;32mI (58882) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (59972) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (59972) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (61052) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (61052) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (62132) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (62132) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (63222) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (63222) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (64302) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (64302) pressure_display: Daily average:  20kPa[0m
+[0;32mI (64302) pressure_display: Daily average:  20kPa[0m
+[0;32mI (64302) pressure_display: Weekly average:  20kPa[0m
+[0;32mI (64302) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (65382) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (65382) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (66472) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (66472) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (67552) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (67552) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (68632) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (68632) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (69722) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (69722) pressure_display: Daily average:  20kPa[0m
+[0;32mI (69722) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (70802) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (70802) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (71882) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (71882) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (72972) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (72972) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (74052) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (74052) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (75132) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (75132) pressure_display: Daily average:  20kPa[0m
+[0;32mI (75132) pressure_display: Daily average:  20kPa[0m
+[0;32mI (75132) pressure_display: Weekly average:  20kPa[0m
+[0;32mI (75132) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (76222) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (76222) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (77302) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (77302) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (78382) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (78382) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (79472) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (79472) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (80552) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (80552) pressure_display: Daily average:  20kPa[0m
+[0;32mI (80552) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (81632) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (81632) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (82722) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (82722) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (83802) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (83802) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (84882) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (84882) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (85972) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (85972) pressure_display: Daily average:  20kPa[0m
+[0;32mI (85972) pressure_display: Daily average:  20kPa[0m
+[0;32mI (85972) pressure_display: Weekly average:  20kPa[0m
+[0;32mI (85972) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (87052) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (87052) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (88132) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (88132) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (89222) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (89222) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (90302) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (90302) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (91392) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (91392) pressure_display: Daily average:  20kPa[0m
+[0;32mI (91392) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (92472) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (92472) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (93552) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (93552) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (94642) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (94642) RELEJ: Iskljucujem Relej.[0m
+[0;32mI (95722) pressure_display: Current Pressure:  20kPa[0m
+[0;32mI (95722) RELEJ: Iskljucujem Relej.[0m

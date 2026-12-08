@@ -1,0 +1,17 @@
+---
+name: hx711
+description: Driver for HX711 24-bit ADC for weigh scales
+version: 1.1.1
+groups:
+  - adc-dac
+code_owners:
+  - UncleRus
+depends:
+  - driver
+  - freertos
+  - esp_idf_lib_helpers
+thread_safe: no
+license: BSD-3-Clause
+copyrights:
+  - name: UncleRus
+    year: 2019

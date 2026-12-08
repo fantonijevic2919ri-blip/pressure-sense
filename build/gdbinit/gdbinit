@@ -1,0 +1,2 @@
+source /home/lich/Documents/IoT/PressureSense/build/gdbinit/symbols
+source /home/lich/Documents/IoT/PressureSense/build/gdbinit/connect
